@@ -124,8 +124,8 @@ public class WraithAnimator implements ModInitializer {
 	}
 
 	private static boolean swing(Entity e, InteractionHand hand) {
-		if (e instanceof LivingEntity le) { le.swing(hand); return true; }
-        	return le.swing(hand, SwingAnimation.DEFAULT, true);
+        if (e instanceof LivingEntity le) {
+            return le.swing(hand, SwingAnimation.DEFAULT, true);
         }
         return false;
     }
