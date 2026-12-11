@@ -159,7 +159,6 @@ public class WraithAnimator implements ModInitializer {
 		if (!e.onGround()) return false;
 		Vec3 m = e.getDeltaMovement();
 		e.setDeltaMovement(m.x, 0.42, m.z);
-		e.hurtMarked = true;
 		return true;
 	}
 
