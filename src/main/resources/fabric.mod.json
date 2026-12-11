@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "wraith-animator",
+  "version": "${version}",
+  "name": "Wraith Animator",
+  "description": "Server-side /wkanim command: swing, use-item, sneak, sprint, jump, hurt and crit animations for any entity (soldiers of the Royal Kingdoms data pack). Clients do not need the mod.",
+  "authors": ["Stable SMP"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.stablesmp.wraithanimator.WraithAnimator"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
